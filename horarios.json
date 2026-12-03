@@ -24,57 +24,7 @@
       {
         "entrada": "09:30",
         "equipa": "4EQ",
-        "espaco": "Análise"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4ER",
         "espaco": "Creative Studio"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4EX",
-        "espaco": "Instrumentação"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4EY",
-        "espaco": "Análise"
-      },
-      {
-        "entrada": "10:30",
-        "equipa": "4EZ",
-        "espaco": "Iniciativa"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4FA",
-        "espaco": "Telecomunicações"
-      },
-      {
-        "entrada": "10:30",
-        "equipa": "4FB",
-        "espaco": "Energias"
-      },
-      {
-        "entrada": "10:30",
-        "equipa": "4FC",
-        "espaco": "Automação"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "T2BN",
-        "espaco": "TA"
-      },
-      {
-        "entrada": "10:30",
-        "equipa": "T2BQ",
-        "espaco": "Autonomia 1"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "T3AU",
-        "espaco": "TA"
       }
     ],
     "2026-12-03": [
@@ -101,57 +51,7 @@
       {
         "entrada": "09:30",
         "equipa": "4EQ",
-        "espaco": "Automação"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4ER",
-        "espaco": "Eletrónica"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4EX",
-        "espaco": "Creative Studio"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4EY",
-        "espaco": "Creative Studio"
-      },
-      {
-        "entrada": "10:30",
-        "equipa": "4EZ",
-        "espaco": "Análise"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4FA",
         "espaco": "Instrumentação"
-      },
-      {
-        "entrada": "10:30",
-        "equipa": "4FB",
-        "espaco": "Telecomunicações"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4FC",
-        "espaco": "Creative Studio"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "T2BN",
-        "espaco": "TA"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "T2BQ",
-        "espaco": "Autonomia 1"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "T3AU",
-        "espaco": "TA"
       }
     ],
     "2026-12-04": [
@@ -178,57 +78,7 @@
       {
         "entrada": "09:30",
         "equipa": "4EQ",
-        "espaco": "Análise"
-      },
-      {
-        "entrada": "10:30",
-        "equipa": "4ER",
-        "espaco": "Iniciativa"
-      },
-      {
-        "entrada": "10:30",
-        "equipa": "4EX",
-        "espaco": "Instrumentação"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4EY",
-        "espaco": "Eletrónica"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4EZ",
-        "espaco": "Creative Studio"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4FA",
-        "espaco": "Creative Studio"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4FB",
-        "espaco": "Creative Studio"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4FC",
-        "espaco": "Automação"
-      },
-      {
-        "entrada": "21:00",
-        "equipa": "T2BN",
-        "espaco": "TA"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "T2BQ",
-        "espaco": "Autonomia 1"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "T3AU",
-        "espaco": "Resultados 2"
+        "espaco": "Autonomia 2"
       }
     ]
   }
