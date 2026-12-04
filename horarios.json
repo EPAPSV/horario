@@ -1,32 +1,5 @@
 {
   "dias": {
-    "2026-12-02": [
-      {
-        "entrada": "09:30",
-        "equipa": "4EM",
-        "espaco": "Energias"
-      },
-      {
-        "entrada": "10:30",
-        "equipa": "4EN",
-        "espaco": "Automação"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4EO",
-        "espaco": "Otimização 2"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4EP",
-        "espaco": "Creative Studio"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4EQ",
-        "espaco": "Creative Studio"
-      }
-    ],
     "2026-12-03": [
       {
         "entrada": "09:30",
