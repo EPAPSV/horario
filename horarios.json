@@ -4,27 +4,77 @@
       {
         "entrada": "09:30",
         "equipa": "4EM",
-        "espaco": "Autonomia 2"
+        "espaco": "Melhoria"
       },
       {
         "entrada": "09:30",
         "equipa": "4EN",
-        "espaco": "Automação"
+        "espaco": "Iniciativa"
       },
       {
-        "entrada": "09:30",
+        "entrada": "10:30",
         "equipa": "4EO",
-        "espaco": "Creative Studio"
-      },
-      {
-        "entrada": "09:30",
-        "equipa": "4EP",
         "espaco": "Otimização 2"
       },
       {
         "entrada": "09:30",
+        "equipa": "4EP",
+        "espaco": "Qualidade 2"
+      },
+      {
+        "entrada": "09:30",
         "equipa": "4EQ",
+        "espaco": "Automação"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4ER",
+        "espaco": "Eletrónica"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EX",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EY",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EZ",
+        "espaco": "Análise"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4FA",
         "espaco": "Instrumentação"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4FB",
+        "espaco": "Telecomunicações"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4FC",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BN",
+        "espaco": "TA"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BQ",
+        "espaco": "Autonomia 1"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T3AU",
+        "espaco": "TA"
       }
     ],
     "2026-12-04": [
@@ -39,19 +89,69 @@
         "espaco": "Melhoria"
       },
       {
-        "entrada": "09:30",
+        "entrada": "10:30",
         "equipa": "4EO",
-        "espaco": "Creative Studio"
+        "espaco": "Otimização 2"
       },
       {
-        "entrada": "09:30",
+        "entrada": "10:30",
         "equipa": "4EP",
-        "espaco": "Eletrónica"
+        "espaco": "Qualidade 2"
       },
       {
         "entrada": "09:30",
         "equipa": "4EQ",
-        "espaco": "Autonomia 2"
+        "espaco": "Análise"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4ER",
+        "espaco": "Iniciativa"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EX",
+        "espaco": "Instrumentação"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EY",
+        "espaco": "Eletrónica"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EZ",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4FA",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4FB",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4FC",
+        "espaco": "Automação"
+      },
+      {
+        "entrada": "21:00",
+        "equipa": "T2BN",
+        "espaco": "TA"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BQ",
+        "espaco": "Autonomia 1"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T3AU",
+        "espaco": "Resultados 2"
       }
     ]
   }
