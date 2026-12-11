@@ -153,6 +153,34 @@
         "equipa": "T3AU",
         "espaco": "Resultados 2"
       }
+    ],
+    "2026-12-14": [
+      {
+        "entrada": "09:30",
+        "equipa": "T3AU",
+        "espaco": "TA"
+      }
+    ],
+    "2026-12-15": [
+      {
+        "entrada": "09:30",
+        "equipa": "T3AU",
+        "espaco": "TA"
+      }
+    ],
+    "2026-12-16": [
+      {
+        "entrada": "10:30",
+        "equipa": "T3AU",
+        "espaco": "TA"
+      }
+    ],
+    "2026-12-17": [
+      {
+        "entrada": "09:30",
+        "equipa": "T3AU",
+        "espaco": "TA"
+      }
     ]
   }
 }
