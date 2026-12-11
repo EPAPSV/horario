@@ -196,6 +196,11 @@
         "espaco": "Energias"
       },
       {
+        "entrada": "10:30",
+        "equipa": "4EZ",
+        "espaco": "Melhoria"
+      },
+      {
         "entrada": "09:30",
         "equipa": "4FA",
         "espaco": "Eletrónica"
@@ -268,6 +273,11 @@
         "espaco": "Energias"
       },
       {
+        "entrada": "09:30",
+        "equipa": "4EZ",
+        "espaco": "Melhoria"
+      },
+      {
         "entrada": "09:39",
         "equipa": "4FA",
         "espaco": "Otimização 2"
@@ -333,6 +343,16 @@
         "entrada": "10:39",
         "equipa": "4EX",
         "espaco": "Autonomia 2"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EY",
+        "espaco": "Melhoria"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EZ",
+        "espaco": "Automação"
       },
       {
         "entrada": "09:30",
@@ -402,6 +422,16 @@
         "espaco": "Eletrónica"
       },
       {
+        "entrada": "09:30",
+        "equipa": "4EY",
+        "espaco": "Otimização 2"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EZ",
+        "espaco": "Automação"
+      },
+      {
         "entrada": "10:30",
         "equipa": "4FA",
         "espaco": "Telecomunicações"
@@ -467,6 +497,16 @@
         "entrada": "10:30",
         "equipa": "4EX",
         "espaco": "Autonomia 2"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EY",
+        "espaco": "Energias"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EZ",
+        "espaco": "Melhoria"
       },
       {
         "entrada": "10:30",
