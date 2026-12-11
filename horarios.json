@@ -162,6 +162,26 @@
       },
       {
         "entrada": "09:30",
+        "equipa": "4EN",
+        "espaco": "Instrumentação"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EO",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BN",
+        "espaco": "Autonomia 1"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "T2BQ",
+        "espaco": "Otimização 1"
+      },
+      {
+        "entrada": "09:30",
         "equipa": "T3AU",
         "espaco": "TA"
       }
@@ -174,6 +194,26 @@
       },
       {
         "entrada": "09:30",
+        "equipa": "4EN",
+        "espaco": "Iniciativa"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EO",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BN",
+        "espaco": "TA"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "T2BQ",
+        "espaco": "Otimização 1"
+      },
+      {
+        "entrada": "09:30",
         "equipa": "T3AU",
         "espaco": "TA"
       }
@@ -183,6 +223,26 @@
         "entrada": "10:30",
         "equipa": "4EM",
         "espaco": "Iniciativa"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EN",
+        "espaco": "Análise"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EO",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BN",
+        "espaco": "Autonomia 1"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BQ",
+        "espaco": "TA"
       },
       {
         "entrada": "09:30",
@@ -198,6 +258,26 @@
       },
       {
         "entrada": "10:30",
+        "equipa": "4EN",
+        "espaco": "Iniciativa"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EO",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BN",
+        "espaco": "TA"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "T2BQ",
+        "espaco": "Otimização 1"
+      },
+      {
+        "entrada": "10:30",
         "equipa": "T3AU",
         "espaco": "TA"
       }
@@ -207,6 +287,26 @@
         "entrada": "09:30",
         "equipa": "4EM",
         "espaco": "Iniciativa"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EN",
+        "espaco": "Telecomunicações"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EO",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BN",
+        "espaco": "Autonomia 1"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "T2BQ",
+        "espaco": "Otimização 1"
       },
       {
         "entrada": "09:30",
