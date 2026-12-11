@@ -157,11 +157,21 @@
     "2026-12-14": [
       {
         "entrada": "09:30",
+        "equipa": "4EM",
+        "espaco": "Iniciativa"
+      },
+      {
+        "entrada": "09:30",
         "equipa": "T3AU",
         "espaco": "TA"
       }
     ],
     "2026-12-15": [
+      {
+        "entrada": "10:30",
+        "equipa": "4EM",
+        "espaco": "Instrumentação"
+      },
       {
         "entrada": "09:30",
         "equipa": "T3AU",
@@ -171,11 +181,33 @@
     "2026-12-16": [
       {
         "entrada": "10:30",
+        "equipa": "4EM",
+        "espaco": "Iniciativa"
+      },
+      {
+        "entrada": "09:30",
         "equipa": "T3AU",
         "espaco": "TA"
       }
     ],
     "2026-12-17": [
+      {
+        "entrada": "10:30",
+        "equipa": "4EM",
+        "espaco": "Ginásio"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "T3AU",
+        "espaco": "TA"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "entrada": "09:30",
+        "equipa": "4EM",
+        "espaco": "Iniciativa"
+      },
       {
         "entrada": "09:30",
         "equipa": "T3AU",
