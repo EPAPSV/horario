@@ -76,6 +76,83 @@
         "equipa": "T3AU",
         "espaco": "Resultados 2"
       }
+    ],
+    "2027-01-05": [
+      {
+        "entrada": "09:30",
+        "equipa": "4EM",
+        "espaco": "Autonomia 2"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EN",
+        "espaco": "Automação"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EO",
+        "espaco": "Instrumentação"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EP",
+        "espaco": "Energias"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EQ",
+        "espaco": "Telecomunicações"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4ER",
+        "espaco": "Análise"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EX",
+        "espaco": "Iniciativa"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EY",
+        "espaco": "Melhoria"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EZ",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4FA",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4FB",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4FC",
+        "espaco": "Eletrónica"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BN",
+        "espaco": "Autonomia 1"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BQ",
+        "espaco": "TA"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T3AU",
+        "espaco": "Resultados 2"
+      }
     ]
   }
 }
