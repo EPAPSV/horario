@@ -230,6 +230,83 @@
         "equipa": "T3AU",
         "espaco": "TA"
       }
+    ],
+    "2027-01-07": [
+      {
+        "entrada": "10:30",
+        "equipa": "4EM",
+        "espaco": "Energias"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EN",
+        "espaco": "Eletrónica"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EO",
+        "espaco": "Instrumentação"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EP",
+        "espaco": "Otimização 2"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4EQ",
+        "espaco": "Automação"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4ER",
+        "espaco": "Telecomunicações"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EX",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EY",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4EZ",
+        "espaco": "Melhoria"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4FA",
+        "espaco": "Iniciativa"
+      },
+      {
+        "entrada": "10:30",
+        "equipa": "4FB",
+        "espaco": "Análise"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "4FC",
+        "espaco": "Creative Studio"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BN",
+        "espaco": "TA"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T2BQ",
+        "espaco": "Otimização 1"
+      },
+      {
+        "entrada": "09:30",
+        "equipa": "T3AU",
+        "espaco": "Resultados 2"
+      }
     ]
   }
 }
